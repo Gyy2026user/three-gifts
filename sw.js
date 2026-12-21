@@ -5,7 +5,7 @@
    · 以后改了页面：把 VERSION 里的 v1 往上加，手机联网打开一次
      就会换到新版本。
    ───────────────────────────────────────────────────────────── */
-const VERSION = "giftbox-pwa-v1";
+const VERSION = "giftbox-pwa-v2";
 const PRECACHE = [
   "./",
   "./index.html",
